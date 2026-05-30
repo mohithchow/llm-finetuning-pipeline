@@ -1,0 +1,28 @@
+# Core ML
+torch==2.3.1
+transformers==4.47.1
+datasets==3.5.0
+accelerate==1.2.1
+
+# Fine-tuning
+peft==0.14.0
+trl==0.13.0
+bitsandbytes==0.45.0    # 4-bit quantization (requires GPU)
+
+# Evaluation
+rouge-score==0.1.2
+nltk==3.9.1
+numpy==2.2.4
+
+# Serving API
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.3
+
+# Utilities
+python-dotenv==1.1.0
+pandas==2.2.3
+huggingface_hub==0.28.1
+
+# Testing
+pytest==8.3.5
